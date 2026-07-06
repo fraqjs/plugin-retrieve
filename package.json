@@ -1,7 +1,7 @@
 {
   "name": "fraq-plugin-retrieve",
   "type": "module",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Retrieve messages in Milky segments",
   "files": [
     "dist"
