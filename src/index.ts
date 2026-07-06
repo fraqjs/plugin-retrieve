@@ -65,7 +65,7 @@ ${Object.entries(s.data)
         blocks.push({
           user_id: message.friend.user_id,
           sender_name: message.friend.remark || message.friend.nickname,
-          segments: msg`Friend Info: ${Object.entries(message.friend)
+          segments: msg`Friend Info:\n${Object.entries(message.friend)
             .map(([k, v]) => `${k}: ${JSON.stringify(v)}`)
             .join('\n')}`,
         });
@@ -75,7 +75,7 @@ ${Object.entries(s.data)
         blocks.push({
           user_id: message.group_member.user_id,
           sender_name: message.group_member.card || message.group_member.nickname,
-          segments: msg`Group Member Info: ${Object.entries(message.group_member)
+          segments: msg`Group Member Info:\n${Object.entries(message.group_member)
             .map(([k, v]) => `${k}: ${JSON.stringify(v)}`)
             .join('\n')}`,
         });
@@ -85,7 +85,7 @@ ${Object.entries(s.data)
         blocks.push({
           user_id: 1094950020,
           sender_name: message.group.group_name,
-          segments: msg`Group Info: ${Object.entries(message.group)
+          segments: msg`Group Info:\n${Object.entries(message.group)
             .map(([k, v]) => `${k}: ${JSON.stringify(v)}`)
             .join('\n')}`,
         });
@@ -94,7 +94,7 @@ ${Object.entries(s.data)
       blocks.push({
         user_id: selfId,
         sender_name: 'Bot',
-        segments: msg`Raw: ${JSON.stringify(message, null, 2)}s`,
+        segments: msg`Raw: ${JSON.stringify(message, null, 2)}`,
       });
 
       return [
