@@ -1,7 +1,7 @@
 {
   "name": "fraq-plugin-retrieve",
   "type": "module",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "获取消息的 Milky 消息段形式",
   "files": [
     "dist"
@@ -21,15 +21,15 @@
   "license": "MIT",
   "packageManager": "pnpm@11.9.0",
   "devDependencies": {
-    "@biomejs/biome": "^2.5.4",
-    "@fraqjs/mock": "^0.1.0",
+    "@biomejs/biome": "^2.5.9",
+    "@fraqjs/plugin-mock": "^1.0.0",
     "@types/node": "^24.13.3",
-    "tsdown": "^0.22.12",
-    "tsx": "^4.23.1",
+    "tsdown": "^0.22.14",
+    "tsx": "^4.23.12",
     "typescript": "^6.0.3"
   },
   "peerDependencies": {
-    "@fraqjs/fraq": "^0.14.0"
+    "@fraqjs/fraq": "^1.0.0"
   },
   "fraq": {
     "category": "development"
